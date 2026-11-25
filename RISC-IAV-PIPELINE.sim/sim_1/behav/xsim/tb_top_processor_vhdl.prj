@@ -1,0 +1,14 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../RISC-IAV-PIPELINE.srcs/components/alu.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/core/control_unit.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/memory/data_memory.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/core/datapath.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/memory/inst_memory.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/components/register_file.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/core/top_processor.vhd" \
+"../../../../RISC-IAV-PIPELINE.srcs/sim_1/new/tb_top_processor.vhd" \
+
+# Do not sort compile order
+nosort

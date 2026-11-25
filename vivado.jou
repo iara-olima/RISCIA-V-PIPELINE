@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Wed Nov 25 17:00:29 2026
+# Process ID: 14843
+# Current directory: /media/iara/Vivado/RISC-IAV-PIPELINE
+# Command line: vivado
+# Log file: /media/iara/Vivado/RISC-IAV-PIPELINE/vivado.log
+# Journal file: /media/iara/Vivado/RISC-IAV-PIPELINE/vivado.jou
+# Running On: iara-Vostro-3500, OS: Linux, CPU Frequency: 4200.000 MHz, CPU Physical cores: 4, Host memory: 8039 MB
+#-----------------------------------------------------------
+start_gui
+open_project /media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.xpr
+update_compile_order -fileset sources_1

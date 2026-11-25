@@ -1,0 +1,13 @@
+0.7
+2020.2
+Oct 13 2023
+20:21:30
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/alu.vhd,1794065058,vhdl,,,,alu,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd,1794065030,vhdl,,,,generic_reg,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/register_file.vhd,1794065044,vhdl,,,,register_file,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/control_unit.vhd,1794066047,vhdl,,,,control_unit,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd,1794569570,vhdl,,,,datapath,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd,1794067120,vhdl,,,,top_processor,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/data_memory.vhd,1794065001,vhdl,,,,data_memory,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/inst_memory.vhd,1794569726,vhdl,,,,inst_memory,,,,,,,,
+/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/sim_1/new/tb_top_processor.vhd,1794067369,vhdl,,,,tb_top_processor,,,,,,,,
