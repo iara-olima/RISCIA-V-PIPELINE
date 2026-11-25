@@ -207,3 +207,4 @@ selectCodeEditor("inst_memory.vhd", 417, 429); // ad (inst_memory.vhd)
 // Elapsed Time for: 'L.f': 03m:58s
 selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top_processor(Structural) (top_processor.vhd), Inst_ControlUnit : control_unit(Combinational) (control_unit.vhd)]", 2, false); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE)
 selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, top_processor(Structural) (top_processor.vhd), Inst_ControlUnit : control_unit(Combinational) (control_unit.vhd)]", 2, false, false, false, false, false, true); // E (PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE) - Double Click
+// [GUI Memory]: 154 MB (+1864kb) [00:11:41]
