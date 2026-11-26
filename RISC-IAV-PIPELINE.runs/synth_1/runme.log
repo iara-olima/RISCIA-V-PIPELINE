@@ -1,0 +1,221 @@
+
+*** Running vivado
+    with args -log top_processor.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_processor.tcl
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source top_processor.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1264.223 ; gain = 66.199 ; free physical = 1335 ; free virtual = 7112
+Command: read_checkpoint -auto_incremental -incremental /media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/utils_1/imports/synth_1/top_processor.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/utils_1/imports/synth_1/top_processor.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top top_processor -part xc7k70tfbv676-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7k70t'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 30487
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1690.664 ; gain = 409.598 ; free physical = 627 ; free virtual = 6407
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'top_processor' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:12]
+INFO: [Synth 8-3491] module 'control_unit' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/control_unit.vhd:4' bound to instance 'Inst_ControlUnit' of component 'control_unit' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'control_unit' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/control_unit.vhd:29]
+INFO: [Synth 8-226] default block is never used [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/control_unit.vhd:45]
+INFO: [Synth 8-256] done synthesizing module 'control_unit' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/control_unit.vhd:29]
+INFO: [Synth 8-3491] module 'datapath' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:5' bound to instance 'Inst_Datapath' of component 'datapath' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:104]
+INFO: [Synth 8-638] synthesizing module 'datapath' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:39]
+INFO: [Synth 8-3491] module 'generic_reg' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd:4' bound to instance 'Inst_PC' of component 'generic_reg' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:140]
+INFO: [Synth 8-638] synthesizing module 'generic_reg' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'generic_reg' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd:14]
+INFO: [Synth 8-3491] module 'register_file' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/register_file.vhd:5' bound to instance 'Inst_RegFile' of component 'register_file' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:188]
+INFO: [Synth 8-638] synthesizing module 'register_file' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/register_file.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'register_file' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/register_file.vhd:28]
+INFO: [Synth 8-226] default block is never used [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:329]
+INFO: [Synth 8-3491] module 'alu' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/alu.vhd:5' bound to instance 'Inst_ALU' of component 'alu' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:336]
+INFO: [Synth 8-638] synthesizing module 'alu' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/alu.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'alu' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/alu.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'datapath' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/datapath.vhd:39]
+INFO: [Synth 8-3491] module 'inst_memory' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/inst_memory.vhd:5' bound to instance 'Inst_IMEM' of component 'inst_memory' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:128]
+INFO: [Synth 8-638] synthesizing module 'inst_memory' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/inst_memory.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'inst_memory' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/inst_memory.vhd:12]
+INFO: [Synth 8-3491] module 'data_memory' declared at '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/data_memory.vhd:5' bound to instance 'Inst_DMEM' of component 'data_memory' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:133]
+INFO: [Synth 8-638] synthesizing module 'data_memory' [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/data_memory.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'data_memory' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/memory/data_memory.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'top_processor' (0#1) [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/core/top_processor.vhd:12]
+WARNING: [Synth 8-7129] Port Start in module top_processor is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1767.633 ; gain = 486.566 ; free physical = 522 ; free virtual = 6305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1785.445 ; gain = 504.379 ; free physical = 520 ; free virtual = 6303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7k70tfbv676-1
+INFO: [Device 21-403] Loading part xc7k70tfbv676-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1793.449 ; gain = 512.383 ; free physical = 520 ; free virtual = 6303
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1810.363 ; gain = 529.297 ; free physical = 481 ; free virtual = 6265
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   16 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 3     
++---Registers : 
+	               16 Bit    Registers := 19    
+	                2 Bit    Registers := 12    
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 23    
+	   4 Input   16 Bit        Muxes := 8     
+	 256 Input   16 Bit        Muxes := 1     
+	   8 Input    2 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   8 Input    1 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 15    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port Start in module top_processor is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 407 ; free virtual = 6184
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 407 ; free virtual = 6184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 407 ; free virtual = 6184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |     0|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.863 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1913.871 ; gain = 632.797 ; free physical = 371 ; free virtual = 6180
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1913.871 ; gain = 0.000 ; free physical = 520 ; free virtual = 6330
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2005.457 ; gain = 0.000 ; free physical = 533 ; free virtual = 6324
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3d4b4683
+INFO: [Common 17-83] Releasing license: Synthesis
+39 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:15 . Memory (MB): peak = 2005.492 ; gain = 737.301 ; free physical = 533 ; free virtual = 6324
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1502.869; main = 1269.114; forked = 354.220
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 2904.359; main = 2005.461; forked = 990.492
+INFO: [Common 17-1381] The checkpoint '/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.runs/synth_1/top_processor.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file top_processor_utilization_synth.rpt -pb top_processor_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 00:34:41 2026...

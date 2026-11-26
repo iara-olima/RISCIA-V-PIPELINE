@@ -119,6 +119,7 @@ architecture Structural of datapath is
     signal mem_write_reg_addr, mem_rs1 : STD_LOGIC_VECTOR(1 downto 0);
     signal mem_DMWrite, mem_DMRead, mem_RegWrite, mem_RegWrite2 : STD_LOGIC;
     signal mem_WriteDataSrc : STD_LOGIC_VECTOR(1 downto 0);
+    signal mem_fwd_result : STD_LOGIC_VECTOR(15 downto 0);
 
     -- Sinais FASE WB
     signal wb_pc, wb_alu_result, wb_read_data, wb_write_data, wb_rs1_inc : STD_LOGIC_VECTOR(15 downto 0);
@@ -202,13 +203,13 @@ begin
     -- ---------------------------------------------------------
     -- FORWARDING PARA O COMPARADOR DO BEQ NA FASE ID
     -- ---------------------------------------------------------
-    id_comp_a <= mem_alu_result when (mem_RegWrite = '1' and mem_write_reg_addr /= "00" and mem_write_reg_addr = id_rs1) else
+    id_comp_a <= mem_fwd_result when (mem_RegWrite = '1' and mem_write_reg_addr /= "00" and mem_write_reg_addr = id_rs1) else
                  mem_rs1_inc    when (mem_RegWrite2 = '1' and mem_rs1 /= "00" and mem_rs1 = id_rs1) else
                  wb_write_data  when (wb_RegWrite = '1' and wb_write_reg_addr /= "00" and wb_write_reg_addr = id_rs1) else
                  wb_rs1_inc     when (wb_RegWrite2 = '1' and wb_rs1 /= "00" and wb_rs1 = id_rs1) else
                  id_reg_a;
 
-    id_comp_b <= mem_alu_result when (mem_RegWrite = '1' and mem_write_reg_addr /= "00" and mem_write_reg_addr = id_rs2) else
+    id_comp_b <= mem_fwd_result when (mem_RegWrite = '1' and mem_write_reg_addr /= "00" and mem_write_reg_addr = id_rs2) else
                  mem_rs1_inc    when (mem_RegWrite2 = '1' and mem_rs1 /= "00" and mem_rs1 = id_rs2) else
                  wb_write_data  when (wb_RegWrite = '1' and wb_write_reg_addr /= "00" and wb_write_reg_addr = id_rs2) else
                  wb_rs1_inc     when (wb_RegWrite2 = '1' and wb_rs1 /= "00" and wb_rs1 = id_rs2) else
@@ -312,13 +313,13 @@ begin
     end process;
 
     forwarded_a <= ex_reg_a       when ForwardA = "00" else
-                   mem_alu_result when ForwardA = "10" else
+                   mem_fwd_result when ForwardA = "10" else
                    mem_rs1_inc    when ForwardA = "11" else
                    wb_rs1_inc     when (wb_RegWrite2 = '1' and wb_rs1 = ex_rs1 and not (wb_RegWrite = '1' and wb_write_reg_addr = ex_rs1)) else
                    wb_write_data;
 
     forwarded_b <= ex_reg_b       when ForwardB = "00" else
-                   mem_alu_result when ForwardB = "10" else
+                   mem_fwd_result when ForwardB = "10" else
                    mem_rs1_inc    when ForwardB = "11" else
                    wb_rs1_inc     when (wb_RegWrite2 = '1' and wb_rs1 = ex_rs2 and not (wb_RegWrite = '1' and wb_write_reg_addr = ex_rs2)) else
                    wb_write_data;
@@ -374,6 +375,7 @@ begin
     mem_dmread_out  <= mem_DMRead;
     
     mem_rs1_inc     <= std_logic_vector(unsigned(mem_alu_result) + 1);
+    mem_fwd_result  <= mem_pc when mem_WriteDataSrc = "01" else mem_alu_result;
 
     -- ==========================================
     -- REGISTRADOR 4: MEM / WB

@@ -129,3 +129,5 @@ WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-f
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/alu.vhd:]
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/generic_reg.vhd:]
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/media/iara/Vivado/RISC-IAV-PIPELINE/RISC-IAV-PIPELINE.srcs/components/register_file.vhd:]
+exit
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 25 17:33:02 2026...
