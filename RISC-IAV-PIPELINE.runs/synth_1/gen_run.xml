@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenRun Id="synth_1" LaunchPart="xc7k70tfbv676-1" LaunchTime="1795664055" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/top_processor.dcp">
-  <File Type="VDS-TIMINGSUMMARY" Name="top_processor_timing_summary_synth.rpt"/>
   <File Type="RDS-DCP" Name="top_processor.dcp"/>
   <File Type="RDS-UTIL-PB" Name="top_processor_utilization_synth.pb"/>
-  <File Type="RDS-UTIL" Name="top_processor_utilization_synth.rpt"/>
-  <File Type="RDS-PROPCONSTRS" Name="top_processor_drc_synth.rpt"/>
-  <File Type="RDS-RDS" Name="top_processor.vds"/>
-  <File Type="REPORTS-TCL" Name="top_processor_reports.tcl"/>
-  <File Type="VDS-TIMING-PB" Name="top_processor_timing_summary_synth.pb"/>
   <File Type="PA-TCL" Name="top_processor.tcl"/>
+  <File Type="RDS-UTIL" Name="top_processor_utilization_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="top_processor_reports.tcl"/>
+  <File Type="RDS-RDS" Name="top_processor.vds"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/components/alu.vhd">

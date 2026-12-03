@@ -225,7 +225,7 @@ begin
     -- HAZARD DETECTION UNIT (Load-Use + Dependências de BEQ)
     -- ---------------------------------------------------------
     stall_flag <= '1' when (
-        -- 1. Caso clássico Load-Use (LW ou LW+ em EX seguido de uso em ID)
+        -- 1. LW ou LW+ em EX seguido de uso em ID
         (ex_DMRead = '1' and ex_write_reg_addr /= "00" and (ex_write_reg_addr = id_rs1 or ex_write_reg_addr = id_rs2)) or
         -- 2. BEQ em ID dependendo de resultado ainda sendo calculado em EX
         (id_Branch = '1' and ex_RegWrite = '1' and ex_write_reg_addr /= "00" and (ex_write_reg_addr = id_rs1 or ex_write_reg_addr = id_rs2)) or
@@ -289,7 +289,7 @@ begin
         ForwardA <= "00";
         ForwardB <= "00";
         
-        -- Forwarding para rs1 (inclui segunda escrita do LW+ com código "11")
+        -- Forwarding para rs1 (ja inclui segunda escrita do LW+)
         if (mem_RegWrite = '1' and mem_write_reg_addr /= "00" and mem_write_reg_addr = ex_rs1) then
             ForwardA <= "10";
         elsif (mem_RegWrite2 = '1' and mem_rs1 /= "00" and mem_rs1 = ex_rs1) then
@@ -374,8 +374,8 @@ begin
     mem_dmwrite_out <= mem_DMWrite;
     mem_dmread_out  <= mem_DMRead;
     
-    mem_rs1_inc     <= std_logic_vector(unsigned(mem_alu_result) + 1);
-    mem_fwd_result  <= mem_pc when mem_WriteDataSrc = "01" else mem_alu_result;
+    mem_rs1_inc     <= std_logic_vector(unsigned(mem_alu_result) + 1); --lw+
+    mem_fwd_result  <= mem_pc when mem_WriteDataSrc = "01" else mem_alu_result; --jal
 
     -- ==========================================
     -- REGISTRADOR 4: MEM / WB
